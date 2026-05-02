@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="description" content="Истории пилотов Формулы 1: легенды паддока, эпохи, факты. Сенна, Шумахер, Хэмилтон, Ферстаппен и другие.">
+  <title>Пилоты и легенды — F1 LEGENDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pilots.css">
+</head>
+<body data-page="pilots">
+
+  <div id="header-slot"></div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="pilots-hero">
+      <div class="pilots-hero__bg">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Ayrton_Senna_9_%28cropped%29.jpg/960px-Ayrton_Senna_9_%28cropped%29.jpg" alt="" loading="eager">
+      </div>
+      <div class="pilots-hero__content">
+        <div class="eyebrow eyebrow--accent" data-reveal style="margin-bottom: var(--space-3);">Истории за рулём</div>
+        <h1 class="pilots-hero__title" data-reveal>Легенды<br>паддока</h1>
+        <blockquote class="pilots-hero__quote" data-reveal>
+          «Гонка — это не просто скорость. Это разговор машины с тобой, и кто кого слышит — тот и побеждает.»
+          <strong>— Айртон Сенна</strong>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ERAS TIMELINE -->
+    <section class="eras">
+      <div class="eras__container">
+        <div class="section-head">
+          <div class="eyebrow eyebrow--accent">Таймлайн</div>
+          <h2 data-reveal>Эпохи Формулы 1</h2>
+        </div>
+        <div class="eras__pin">
+          <div class="eras__track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILOTS GRID -->
+    <section class="pilots-grid">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow eyebrow--accent">8 икон</div>
+          <h2 data-reveal>Те, кто переписал учебники</h2>
+          <p style="color: var(--color-text-muted); max-width: 600px; margin-top: var(--space-2);">Кликните по карточке, чтобы прочитать подробную биографию и ключевые моменты карьеры пилота.</p>
+        </div>
+        <div class="pilots-grid__inner"></div>
+      </div>
+    </section>
+
+    <!-- TEAMS -->
+    <section class="teams">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow eyebrow--accent">Команды-легенды</div>
+          <h2 data-reveal>Конструкторские династии</h2>
+        </div>
+        <div class="teams__grid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="pilots-cta">
+      <div class="container">
+        <h2 data-reveal>Хотите кусочек этой истории?</h2>
+        <p>В нашей коллекции — подлинные шлемы, перчатки, комбинезоны и атрибутика чемпионов. Каждый лот с сертификатом и историей.</p>
+        <a href="shop.html" class="btn btn--primary">
+          Смотреть коллекцию
+          <span class="arrow"><svg viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h15M11 1l5 5-5 5"/></svg></span>
+        </a>
+
+        <div class="pilots-cta__sources">
+          <strong>Источники</strong>
+          Биографии и факты пересказаны на основе открытых материалов Wikipedia (CC BY-SA 4.0), а также данных formula1.com, autosport.com и motorsport.com. Тексты адаптированы редакцией F1 LEGENDS. Изображения — стилизованные иконки авторской работы.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-slot"></div>
+  <div id="modal-slot"></div>
+
+  <script type="module" src="assets/js/partials.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

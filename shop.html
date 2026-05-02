@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="description" content="Коллекция эксклюзивных лотов F1 LEGENDS: шлемы, комбинезоны, перчатки и атрибутика звёзд Формулы 1. Каждый лот с сертификатом подлинности.">
+  <title>Коллекция — F1 LEGENDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="shop">
+
+  <div id="header-slot"></div>
+
+  <main id="main">
+
+    <section class="shop-hero">
+      <div class="shop-hero__bg">
+        <img src="https://images.unsplash.com/photo-1678919225767-c2d4dff33ab4?w=1920&q=80&auto=format&fit=crop" alt="" loading="eager">
+      </div>
+      <div class="container">
+        <div class="eyebrow eyebrow--accent" data-reveal>Коллекция</div>
+        <h1 class="shop-hero__title" data-reveal>Лоты, которые<br>пишут историю</h1>
+        <p class="shop-hero__sub"><strong>20+ лотов</strong> · все с сертификатом подлинности · экспресс-доставка по Москве</p>
+      </div>
+    </section>
+
+    <section class="shop">
+      <div class="shop__layout">
+
+        <aside class="filters">
+          <div class="filters__header">
+            <div class="filters__title">Фильтры</div>
+            <button class="filters__reset" type="button">Сбросить</button>
+          </div>
+          <div class="filters__body"></div>
+        </aside>
+
+        <div class="shop__main">
+          <div class="shop__head">
+            <div class="shop__count">Найдено: <strong data-shop-count>0</strong></div>
+            <select class="shop__sort">
+              <option value="featured">Популярные</option>
+              <option value="price-asc">Цена ↑</option>
+              <option value="price-desc">Цена ↓</option>
+              <option value="year-desc">Год ↓</option>
+              <option value="year-asc">Год ↑</option>
+            </select>
+          </div>
+          <div class="shop__grid"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-slot"></div>
+  <div id="modal-slot"></div>
+
+  <script type="module" src="assets/js/partials.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
